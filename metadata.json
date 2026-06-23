@@ -1,0 +1,6 @@
+{
+  "name": "What's Dying?",
+  "description": "An AI-powered recipe matcher that helps you instantly cook meals using ingredients from your fridge before they expire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
